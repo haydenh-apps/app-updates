@@ -1,1 +1,1 @@
-{"versionCode":8, "versionName":"1.7", "apk":"MuseAlarm.apk", "notes":"Test update — proving in-app updates work."}
+{"versionCode":9, "versionName":"1.8", "apk":"MuseAlarm.apk", "notes":"Update fix — one missing permission line was killing every update tap. Fixed."}
