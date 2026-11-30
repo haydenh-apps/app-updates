@@ -1,1 +1,1 @@
-{"versionCode":4, "versionName":"1.3", "apk":"AdBlock.apk", "notes":"Updater fix — if Update did nothing before, this is the one that fixes it."}
+{"versionCode":5, "versionName":"1.4", "apk":"AdBlock.apk", "notes":"Update fix — one missing permission line was killing every update tap. Fixed."}
