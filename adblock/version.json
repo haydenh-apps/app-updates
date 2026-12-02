@@ -1,1 +1,1 @@
-{"versionCode":5, "versionName":"1.4", "apk":"AdBlock.apk", "notes":"Update fix — one missing permission line was killing every update tap. Fixed."}
+{"versionCode":6, "versionName":"1.5", "apk":"AdBlock.apk", "notes":"Auto-update added - the app downloads updates itself, tap the notification to install."}
