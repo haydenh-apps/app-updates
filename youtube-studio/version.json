@@ -1,4 +1,4 @@
 {
-  "version": "1.1.0",
-  "notes": "Version 1.1\n- AI Video tab now really makes videos: save your Replicate key in Settings, write a prompt, pick a style, a shape, and a length up to a minute, and the finished video lands in your Videos tab\n- Settings now explains how to get a Replicate key\n- Small fixes under the hood"
+  "version": "1.2.0",
+  "notes": "Version 1.2\n- Fixed the updater: it now waits for the app to close all the way, copies the files to the right place, reopens the app on its own, and keeps a log of every step\n- New Diagnostics tab: your version, folders, video engine, sign-in states, a test update download button, and the update log to send to Muse if anything ever breaks"
 }
