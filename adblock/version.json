@@ -1,1 +1,1 @@
-{"versionCode":7, "versionName":"1.6", "apk":"AdBlock.apk", "notes":"Auto-update test - checking the notification flow."}
+{"versionCode":8, "versionName":"1.7", "apk":"AdBlock.apk", "notes":"Battery fix - Muse AdBlock was using way too much CPU in the background. It now keeps its counts in memory instead of saving to storage on every lookup, remembers recent answers for a minute instead of re-asking, and updates its notification less often. Same blocklist, same blocking - just much easier on your battery."}
