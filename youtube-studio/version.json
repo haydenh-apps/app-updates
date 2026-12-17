@@ -1,4 +1,4 @@
 {
-  "version": "1.2.0",
-  "notes": "Version 1.2\n- Fixed the updater: it now waits for the app to close all the way, copies the files to the right place, reopens the app on its own, and keeps a log of every step\n- New Diagnostics tab: your version, folders, video engine, sign-in states, a test update download button, and the update log to send to Muse if anything ever breaks"
+  "version": "1.3.0",
+  "notes": "Version 1.3 - Make with Muse\n- AI Video tab now starts with Make with Muse, free and no key needed\n- Write your idea, pick style, shape and length, hit Copy prompt and open Muse, then paste it in Muse\n- When Muse finishes, download the video and hit Bring Muse video in to put it in your Videos tab\n- Replicate is still there as an optional extra if you have a key\n- Photo video maker is still there too"
 }
